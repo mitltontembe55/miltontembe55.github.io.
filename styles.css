@@ -3,13 +3,15 @@
 :root {
  color-scheme: light;
   --paper: #eeece6;
-  --charcoal: #302a29;
-  --charcoal-deep: #302a29;
-  --ivory: #f6f1ea;
-  --muted: #bcb4ab;
-  --gold: #c7a66a;
-  --gold-light: #e0c790;
-  --line: rgba(48, 42, 41, .56);
+  --charcoal: #302a29;         /* Fundo principal (Carvão Quente) */
+  --charcoal-elevated: #3d3534; /* Nova: Para o fundo dos cartões/botões das redes sociais */
+  --charcoal-deep: #241f1e;     /* Ajustado: Mais escuro para criar contraste em sombras ou rodapé */
+  --ivory: #f7f4ef;            /* Branco Marfim suave para títulos e textos principais */
+  --muted: #b8b0a8;            /* Cinzento Areia para os usernames (@) e textos secundários */
+  --gold: #d8c08e;             /* Dourado Champagne para bordas, ícones e o botão CTA */
+  --gold-light: #e8d5ad;       /* Dourado mais claro para efeito de hover (passar o rato) */
+  --line: rgba(216, 192, 142, 0.25); /* Linhas divisórias em dourado subtil em vez de escuro invisível */
+  
   font-family: Inter, "Avenir Next", Avenir, "Segoe UI", sans-serif;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
