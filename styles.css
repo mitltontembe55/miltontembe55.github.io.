@@ -1,10 +1,10 @@
 @charset "UTF-8";
 
 :root {
-  color-scheme: light;
+ color-scheme: light;
   --paper: #eeece6;
-  --charcoal: #0e162e;
-  --charcoal-deep: #0e162e;
+  --charcoal: #00249C;
+  --charcoal-deep: #00249C;
   --ivory: #f6f1ea;
   --muted: #bcb4ab;
   --gold: #c7a66a;
